@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const { TOWNS, PLACE_CATEGORIES, REGIONS } = require('./config/towns');
