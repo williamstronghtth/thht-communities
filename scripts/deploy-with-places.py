@@ -189,6 +189,7 @@ def get_community_css():
     """Inline CSS for community pages — extended with place cards"""
     return """<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
+.bt-sidebar-wrap{display:none!important}.bt-content-wrap{width:100%!important;max-width:100%!important;flex:0 0 100%!important}
 .thht-community{font-family:'Lato',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a202c;line-height:1.6}
 .thht-community *{box-sizing:border-box}
 .thht-community h1,.thht-community h2,.thht-community h3,.thht-community h4{font-family:'Playfair Display',Georgia,serif}
