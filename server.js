@@ -92,7 +92,7 @@ app.get('/', (req, res) => {
     <section class="hero">
       <div class="container">
         <h1 class="hero__title">Discover Your Next Community</h1>
-        <p class="hero__subtitle">Explore the neighborhoods we serve across New Hampshire and Florida. Find local dining, coffee shops, parks, schools, and more.</p>
+        <p class="hero__subtitle">Explore the neighborhoods we serve across Southern New Hampshire. Find local dining, coffee shops, parks, schools, and more.</p>
       </div>
     </section>
     <div class="container">
@@ -146,7 +146,7 @@ app.get('/community/:slug', (req, res) => {
           </div>
           <div class="geo-card">
             <h3>📍 Location</h3>
-            <p>${town.name} is located in ${town.region}, offering ${town.state === 'NH' ? 'no sales tax, no income tax, and easy access to Boston' : 'year-round sunshine, no state income tax, and easy beach access'}.</p>
+            <p>${town.name} is located in ${town.region}, offering no sales tax, no income tax, and easy access to Boston.</p>
           </div>
           <div class="geo-card">
             <h3>🏫 Community</h3>

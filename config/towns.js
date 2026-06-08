@@ -62,43 +62,6 @@ const TOWNS = [
     hero: 'New Hampshire\'s second-largest city — twice named "Best Place to Live in America."',
     about: 'Nashua is a dynamic city of nearly 90,000 residents, consistently ranked among the best places to live in the United States. Located along the Merrimack River, Nashua offers a thriving arts scene, diverse dining, excellent healthcare at St. Joseph Hospital, and a strong job market anchored by tech and defense companies. The city combines urban amenities with New Hampshire\'s tax-free shopping and no income tax advantage.',
     highlights: ['No sales or income tax', 'Diverse dining scene', 'Arts & culture district', 'Strong job market']
-  },
-  // --- Florida ---
-  {
-    slug: 'port-orange-fl',
-    name: 'Port Orange',
-    state: 'FL',
-    region: 'Central Florida Coast',
-    lat: 29.1383,
-    lng: -80.9956,
-    radius: 6000,
-    hero: 'A family-friendly coastal city with top schools and year-round sunshine.',
-    about: 'Port Orange is a thriving city of about 65,000 on Florida\'s Atlantic coast, just south of Daytona Beach. Known for its excellent schools, safe neighborhoods, and beautiful parks, Port Orange is a top choice for families relocating to Central Florida. Spruce Creek, one of the nation\'s premier fly-in communities, calls Port Orange home. The city offers easy access to beaches, the Intracoastal Waterway, and I-95 for commuters.',
-    highlights: ['Top-rated schools', 'Spruce Creek fly-in community', 'Dunlawton Sugar Mill Gardens', 'Beach access']
-  },
-  {
-    slug: 'daytona-beach-fl',
-    name: 'Daytona Beach',
-    state: 'FL',
-    region: 'Central Florida Coast',
-    lat: 29.2108,
-    lng: -81.0228,
-    radius: 8000,
-    hero: 'The World\'s Most Famous Beach — motorsports, culture, and coastal living.',
-    about: 'Daytona Beach is an iconic Florida destination known worldwide for its hard-packed sand beach, the Daytona International Speedway, and Bike Week. Beyond the tourism, Daytona Beach is home to a growing residential community of about 75,000, with an emerging downtown arts district, Embry-Riddle Aeronautical University, and a revitalized riverfront. Affordable real estate and no state income tax make it attractive for both families and retirees.',
-    highlights: ['23 miles of beaches', 'Daytona International Speedway', 'Emerging arts district', 'No state income tax']
-  },
-  {
-    slug: 'ormond-beach-fl',
-    name: 'Ormond Beach',
-    state: 'FL',
-    region: 'Central Florida Coast',
-    lat: 29.2858,
-    lng: -81.0559,
-    radius: 6000,
-    hero: 'The Birthplace of Speed — upscale coastal living north of Daytona.',
-    about: 'Ormond Beach, known as "The Birthplace of Speed" for its early automobile racing history, is an upscale coastal community of about 45,000 just north of Daytona Beach. The city offers pristine beaches, the scenic Ormond Scenic Loop, Tomoka State Park, and a charming Granada Boulevard shopping district. With its blend of natural beauty, history, and modern conveniences, Ormond Beach attracts families and professionals seeking a quieter alternative to Daytona.',
-    highlights: ['Ormond Scenic Loop', 'Tomoka State Park', 'Granada Blvd shops', 'Upscale neighborhoods']
   }
 ];
 
