@@ -187,11 +187,13 @@ def fetch_all_places_for_town(town):
 
 def get_community_css():
     """Inline CSS for community pages — extended with place cards"""
-    return """<style>
-.thht-community{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a202c;line-height:1.6}
+    return """<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+.thht-community{font-family:'Lato',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a202c;line-height:1.6}
 .thht-community *{box-sizing:border-box}
+.thht-community h1,.thht-community h2,.thht-community h3,.thht-community h4{font-family:'Playfair Display',Georgia,serif}
 .thht-hero{background:linear-gradient(135deg,#1a365d 0%,#2b6cb0 100%);color:#fff;padding:3.5rem 2rem;border-radius:12px;margin-bottom:2rem;text-align:center}
-.thht-hero h1{font-size:2.2rem;font-weight:700;margin:0 0 .75rem 0}
+.thht-hero h1{font-family:'Playfair Display',Georgia,serif;font-size:2.2rem;font-weight:700;margin:0 0 .75rem 0}
 .thht-hero p{font-size:1.15rem;opacity:.9;max-width:600px;margin:0 auto}
 .thht-badges{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.25rem}
 .thht-badge{background:rgba(255,255,255,.2);color:#fff;padding:.4rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600}
