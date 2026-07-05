@@ -1,0 +1,39 @@
+/* === Town Origin === */
+/* Serif history hook above the stats block on each community town page.
+   Visual treatment per Iris Vale: serif font, cream/off-white background,
+   thin rules, reads as "written by a person, not a database." */
+
+.town-origin {
+  --town-origin-cream: #faf6ef;
+  --town-origin-rule: #d9cfc0;
+  --town-origin-ink: #3a352e;
+  --town-origin-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+
+  max-width: var(--max-width, 1200px);
+  margin: 0 auto 2rem;
+  padding: 2rem 1.5rem;
+  background: var(--town-origin-cream);
+  border-top: 1px solid var(--town-origin-rule);
+  border-bottom: 1px solid var(--town-origin-rule);
+}
+
+.town-origin__quote {
+  margin: 0;
+  max-width: 46rem;
+  font-family: var(--town-origin-serif);
+  font-size: 1.35rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--town-origin-ink);
+}
+
+/* Mobile-first: bump size up on wider viewports. */
+@media (min-width: 768px) {
+  .town-origin {
+    padding: 2.75rem 2rem;
+  }
+
+  .town-origin__quote {
+    font-size: 1.6rem;
+  }
+}
