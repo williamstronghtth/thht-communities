@@ -1,0 +1,122 @@
+/* === Market Pulse === */
+/* Dated local market-data section rendered below the stats block on each
+   community town page. Brand-forward (Cobalt header) to read as an active,
+   maintained data feed — the counterpoint to the evergreen Town Origin serif. */
+
+.market-pulse {
+  --mp-cobalt: #2563a9;
+  --mp-sunflower: #f7c948;
+  --mp-ink: #1f2933;
+  --mp-muted: #6b7280;
+  --mp-surface: #ffffff;
+  --mp-border: #e4e7eb;
+  --mp-up: #1a7f52;
+  --mp-down: #b23b3b;
+
+  max-width: var(--max-width, 1200px);
+  margin: 0 auto 2.5rem;
+  padding: 1.75rem 1.5rem;
+  background: var(--mp-surface);
+  border: 1px solid var(--mp-border);
+  border-top: 4px solid var(--mp-cobalt);
+  border-radius: 8px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.market-pulse__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.market-pulse__title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--mp-cobalt);
+  letter-spacing: -0.01em;
+}
+
+.market-pulse__updated {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--mp-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.market-pulse__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.market-pulse__metric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+.market-pulse__value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--mp-ink);
+  line-height: 1.1;
+}
+
+.market-pulse__label {
+  font-size: 0.85rem;
+  color: var(--mp-muted);
+}
+
+.market-pulse__trend {
+  font-size: 0.9rem;
+}
+
+.market-pulse__trend--up { color: var(--mp-up); }
+.market-pulse__trend--down { color: var(--mp-down); }
+.market-pulse__trend--flat { color: var(--mp-muted); }
+
+.market-pulse__note {
+  margin: 1rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--mp-ink);
+  border-left: 3px solid var(--mp-sunflower);
+  padding-left: 0.85rem;
+}
+
+.market-pulse__placeholder-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--mp-muted);
+}
+
+.market-pulse__link {
+  color: var(--mp-cobalt);
+  font-weight: 600;
+}
+
+/* Mobile-first: two-up metrics on tablet, four-up on desktop. */
+@media (min-width: 600px) {
+  .market-pulse__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .market-pulse {
+    padding: 2rem;
+  }
+
+  .market-pulse__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
